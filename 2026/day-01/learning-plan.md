@@ -10,7 +10,7 @@ So that New integrations in existing code becomes easier, testing and deployment
 
 ## 👨‍💻 Current Level
 
-I am a student purcuing my Master's degree. I know pretty well about Web developing in MERN stack, but a complete beginner in DevOps.
+I am a student pursuing my Master's degree. I know pretty well about Web developing in MERN stack, but a complete beginner in DevOps.
 
 ---
 
